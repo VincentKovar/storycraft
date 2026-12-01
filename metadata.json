@@ -1,0 +1,6 @@
+{
+  "name": "Storycraft — Narrative Design & Game Writing Studio",
+  "description": "Self-paced game narrative design bootcamp, iterative project workspace, studio writer tests, and portfolio case study builder.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
