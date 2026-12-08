@@ -9,10 +9,10 @@ A self-paced game narrative design bootcamp, iterative project workspace, branch
 
 <p>
   <a href="https://vincentkovar.github.io/storycraft/" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/Live_Demo-GitHub_Pages-1D4ED8?style=for-the-badge" alt="Launch Live Site on GitHub Pages" />
+    <img src="./docs/badges/live-demo.svg" alt="Launch Live Site on GitHub Pages" />
   </a>
-  <img src="https://img.shields.io/badge/Curriculum-8_Modules_%C2%B7_16_Iterations-0F172A?style=for-the-badge" alt="8 Modules and 16 Iterations" />
-  <img src="https://img.shields.io/badge/AI_Mode-Instructor_Only_(No_Ghostwriting)-059669?style=for-the-badge" alt="Instructor Only Mode" />
+  <img src="./docs/badges/curriculum.svg" alt="8 Modules and 16 Iterations" />
+  <img src="./docs/badges/ai-mode.svg" alt="Instructor Only Mode" />
 </p>
 
 <p>
