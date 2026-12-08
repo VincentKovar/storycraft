@@ -7,9 +7,8 @@
 **Write for games. Build for your portfolio.**  
 A self-paced game narrative design bootcamp, iterative project workspace, branching dialogue playtester, studio writer test lab, and portfolio case study builder.
 
-<!-- Easy HTML Link for GitHub Pages (Replace YOUR_USERNAME and YOUR_REPO after enabling GitHub Pages) -->
 <p>
-  <a href="https://YOUR_USERNAME.github.io/YOUR_REPO/" target="_blank" rel="noopener noreferrer">
+  <a href="https://vincentkovar.github.io/storycraft/" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/Live_Demo-GitHub_Pages-1D4ED8?style=for-the-badge" alt="Launch Live Site on GitHub Pages" />
   </a>
   <img src="https://img.shields.io/badge/Curriculum-8_Modules_%C2%B7_16_Iterations-0F172A?style=for-the-badge" alt="8 Modules and 16 Iterations" />
@@ -17,8 +16,8 @@ A self-paced game narrative design bootcamp, iterative project workspace, branch
 </p>
 
 <p>
-  <strong>Direct HTML Link:</strong>
-  <a href="https://YOUR_USERNAME.github.io/YOUR_REPO/">https://YOUR_USERNAME.github.io/YOUR_REPO/</a>
+  <strong>Live site:</strong>
+  <a href="https://vincentkovar.github.io/storycraft/">https://vincentkovar.github.io/storycraft/</a>
 </p>
 
 </div>
@@ -71,9 +70,9 @@ Unlike generic AI writing tools, Storycraft's built-in **AI Craft Instructor** o
 - **VO Recording Cue Sheet (Module 08)**: Author booth-ready cues with deterministic IDs, effort levels, audio FX notes, and one-click `.csv` export.
 
 ### 3. Studio Game Writer Tests & Mock Interview Lab
-- **Test 01 · Mobile MMO Strategy**: FTUE onboarding dialogue with live `<= 120` character bubble validation, Hero Bio, and 5 tactical barks.
-- **Test 02 · AAA Open-World Action RPG**: 3-branch systemic quest encounter, diegetic environmental lore note, and world-reactive post-quest barks.
-- **Test 03 · AA Narrative Crime Thriller**: Interruptible vehicle ambient banter and subtext-driven cinematic confrontation script.
+- **Test 01 · Post-Apocalyptic Strategy RPG (Mobile)**: FTUE onboarding dialogue with live `<= 120` character bubble validation, Hero Bio, and 5 tactical barks.
+- **Test 02 · Open-World Mythic Action RPG (AAA)**: 3-branch systemic quest encounter, diegetic environmental lore note, and world-reactive post-quest barks.
+- **Test 03 · Narrative Crime Thriller (AA)**: Interruptible vehicle ambient banter and subtext-driven cinematic confrontation script.
 - **1-on-1 Mock Studio Interview**: Practice defending your saved portfolio case study with an AI interviewer calibrated to AAA, AA, Mobile, or Games Recruiter expectations.
 
 ### 4. Portfolio Case Study Builder & Exports
@@ -114,13 +113,13 @@ This repository is structured to keep all credentials safe in both local develop
 ## Local Installation & Setup
 
 ### Prerequisites
-- **Node.js** `>= 20.x` (Node `22.x` recommended)
+- **Node.js** `20.19+` or `22.12+` (required by Vite 8; Node `22.x` recommended)
 - **npm** `>= 10.x`
 
 ### 1. Clone & Install Dependencies
 ```bash
-git clone https://github.com/YOUR_USERNAME/YOUR_REPO.git
-cd YOUR_REPO
+git clone https://github.com/VincentKovar/storycraft.git
+cd storycraft
 npm install
 ```
 
@@ -156,10 +155,9 @@ This repository includes a pre-configured GitHub Actions workflow at `.github/wo
 2. In your GitHub repository, go to **Settings → Pages**.
 3. Under **Build and deployment → Source**, select **GitHub Actions**.
 4. The **Deploy Storycraft to GitHub Pages** workflow will run automatically (or trigger it manually under the **Actions** tab).
-5. Once complete, replace `YOUR_USERNAME/YOUR_REPO` in the HTML link at the top of this `README.md`:
-   ```html
-   <a href="https://YOUR_USERNAME.github.io/YOUR_REPO/">Launch Storycraft Studio</a>
-   ```
+5. Once the run finishes, the site is live at **https://vincentkovar.github.io/storycraft/**.
+
+> **Tip:** If a deploy fails, start a fresh run with **Run workflow** on the Actions tab. Avoid **Re-run all jobs**, which leaves a duplicate site package behind and makes the deploy step fail.
 
 ---
 
